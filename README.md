@@ -55,9 +55,11 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | **PortVizz** | Quantitative portfolio management web app with a 4-stage ML optimization pipeline, backtesting engine, and RAG financial chatbot. | `Next.js` `Python` `Node.js` `ML` |
+| **Bangkok Traffic Data Warehouse** | Medallion (Bronze → Silver → Gold) pipeline integrating 4 sources (~20 GB / ~200M rows) into a DuckDB/Parquet warehouse, cutting size by 93.4%. Includes a zero-leakage feature store (78 features) validated by 5 data quality gates for 1-hour-ahead congestion forecasting. | `Python` `Airflow` `Docker` `DuckDB` `LightGBM` |
+| **Thai–English Disaster Post Triage** | Bilingual NLP system that classifies disaster posts into 4 severity levels (86% accuracy) and gives survival advice from official manuals via RAG. A Gemini verifier with guardrails lifted hard Thai cases from 50% to 90%. | `Python` `FAISS` `BM25` `Gemini API` `FastAPI` |
 | **IP&S** | Full-stack IT portfolio & skill credentialing platform with instructor badge endorsements and Web Worker WebP compression. | `Elysia.js` `Firebase` `React` `Swagger` |
-| **Hacker News ETL** | Automated ETL pipeline ingesting live REST API data into a local JSON Data Lake and SQLite Data Warehouse for SQL analytics. | `Python` `Pandas` `SQLite` `REST API` |
 | **Hatyai Condo** | End-to-end property management system with room occupancy tracking, utility billing, and a public tenant portal. | `PostgreSQL` `Node.js` `React` |
+| **Hacker News ETL** | Automated ETL pipeline ingesting live REST API data into a local JSON Data Lake and SQLite Data Warehouse for SQL analytics. | `Python` `Pandas` `SQLite` `REST API` |
 
 ---
 
